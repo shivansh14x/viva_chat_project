@@ -1,4 +1,4 @@
-# Video Chat App ✨
+# Video Chat Project ✨
 
 This is a video calling application where users can connect with others through video calls. The app also allows users to mute their microphone and camera during calls. In addition to video chat, there is a built-in real-time text chat feature with notifications.  
 
@@ -33,6 +33,3 @@ The application is a Progressive Web App (PWA), which means users can install it
 
 ---
 
-## Contributor  
-
-- Divyansh  
